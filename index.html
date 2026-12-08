@@ -58,7 +58,9 @@
   @keyframes pulse{70%{box-shadow:0 0 0 10px rgba(34,211,238,0)}100%{box-shadow:0 0 0 0 rgba(34,211,238,0)}}
   h1{font-size:60px;line-height:1.05;margin:0 0 14px;font-weight:800;letter-spacing:-1.5px}
   h1 .serif{font-family:"Playfair Display",Georgia,serif;font-style:italic;font-weight:600;letter-spacing:0}
-  .role{font-size:22px;font-weight:600;margin:0 0 20px;min-height:1.5em}
+  .role{font-size:24px;font-weight:700;margin:0 0 8px}
+  .focus{font-size:18px;color:#cbd5e1;font-weight:500;margin:0 0 20px;min-height:1.6em}
+  .focus .typed{color:#67e8f9;font-weight:600}
   .role .typed{border-right:2px solid var(--a2);padding-right:3px;animation:caret 1s step-end infinite}
   @keyframes caret{50%{border-color:transparent}}
   .lead{font-size:18.5px;color:var(--muted);max-width:600px;margin:0 0 32px}
@@ -198,7 +200,8 @@
   <div class="wrap hero">
     <div>
       <h1 class="reveal d1">Fatemeh <span class="serif grad-text">(Faith)</span><br>Safaei</h1>
-      <p class="role reveal d2"><span class="grad-text">Data Scientist</span> &middot; <span class="typed" id="typed">PhD in Statistics</span></p>
+      <p class="role reveal d2"><span class="grad-text">Data Scientist</span> &middot; <span class="grad-text">PhD in Statistics</span></p>
+      <p class="focus reveal d2">Specializing in <span class="typed" id="typed">Machine Learning</span></p>
       <p class="lead reveal d2">I build machine learning, forecasting, and simulation models that people rely on to make decisions, and I take them all the way to production. Over 10 years across fintech, energy, research, and consulting.</p>
       <div class="btns reveal d3">
         <a class="btn primary" href="#projects">See my projects
@@ -418,7 +421,7 @@
   document.querySelectorAll('[data-count]').forEach(el=>cio.observe(el));
 
   // rotating role text
-  const roles=['PhD in Statistics','Machine Learning','Forecasting','GenAI & RAG','Deep Reinforcement Learning'];
+  const roles=['Machine Learning','Forecasting','Bayesian Statistics','GenAI & RAG','Deep Reinforcement Learning'];
   const typed=document.getElementById('typed');let ri=0,ci=roles[0].length,del=true;
   if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
     setTimeout(function tick(){
